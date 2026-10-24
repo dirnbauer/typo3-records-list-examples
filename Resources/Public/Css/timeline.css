@@ -3,7 +3,7 @@
  * card per record on the right. Part of EXT:records_list_examples.
  */
 
-@import "./record-card-shared.css?v=2.0.0";
+@import "./record-card-shared.css?v=2.0.2";
 
 .rle-timeline__list {
     padding: 1.25rem;

@@ -33,7 +33,7 @@ Records List Types. The package contributes no PHP runtime class.
 | --- | --- |
 | TYPO3 | 14.3 or later (v14 series) |
 | PHP | 8.4 or 8.5 |
-| Records List Types | Exact matching 2.0.0 release |
+| Records List Types | Exact matching 2.0.2 release |
 | Installation | Composer mode only |
 
 ## Install

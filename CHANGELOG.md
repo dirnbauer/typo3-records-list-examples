@@ -3,6 +3,16 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.0.2 — 2026-10-24
+
+### Changed
+
+- Synchronize the documented release and shared stylesheet cache keys with the paired package version.
+- Restore the exact matching Records List Types release required by the existing package contract tests.
+- Refresh compatible Composer development tools and dependency audit coverage.
+- Use the explicit dependency-resolution XML option supported by PHPUnit 12 and 13, removing the deprecated execution-order syntax.
+- Pin current CI action releases and patched MariaDB images; require PHP 8.4 and 8.5 checks.
+
 ## 2.0.0 - 2026-09-24
 
 - Restore the 1.4.0 example view templates and styles to accompany the classic

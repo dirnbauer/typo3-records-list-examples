@@ -3,7 +3,7 @@
 # runTests.sh: one entry point for local and CI checks. It only needs the
 # composer-installed binaries in vendor/bin, so it runs the same everywhere.
 #
-#   Build/Scripts/runTests.sh -s <suite>
+#   Build/Scripts/runTests.sh -s <suite> [-p 8.4|8.5]
 #
 set -euo pipefail
 
@@ -13,7 +13,7 @@ PHP_MEMORY_LIMIT="${PHP_MEMORY_LIMIT:-1G}"
 
 usage() {
     cat <<'USAGE'
-Usage: Build/Scripts/runTests.sh -s <suite>
+Usage: Build/Scripts/runTests.sh -s <suite> [-p 8.4|8.5]
 
 Suites:
   lint        PHP syntax and XLIFF well-formedness.
@@ -24,7 +24,7 @@ Suites:
   functional  Functional tests: every example view renders through the Records
               module. SQLite by default; export typo3Database* for MariaDB.
   composer    composer validate (the exact paired dependency is an intentional warning).
-  audit       composer audit; CI reports advisories without blocking.
+  audit       composer audit; Fail on advisories or abandoned dependencies.
   ci          composer, lint, cgl, phpstan and unit (functional needs a database).
 
 Environment:
@@ -33,14 +33,20 @@ USAGE
 }
 
 SUITE=""
-while getopts "s:h" opt; do
+PHP_VERSION=""
+while getopts "s:p:h" opt; do
     case "${opt}" in
         s) SUITE="${OPTARG}" ;;
+        p) PHP_VERSION="${OPTARG}" ;;
         h) usage; exit 0 ;;
         *) usage; exit 64 ;;
     esac
 done
 [[ -n "${SUITE}" ]] || { usage; exit 64; }
+if [[ -n "${PHP_VERSION}" && "$(php -r 'echo PHP_MAJOR_VERSION . "." . PHP_MINOR_VERSION;')" != "${PHP_VERSION}" ]]; then
+    echo "Run this command using PHP ${PHP_VERSION} in PATH." >&2
+    exit 1
+fi
 
 run_lint() {
     local failed=0 output
@@ -80,7 +86,7 @@ case "${SUITE}" in
     unit)       run_phpunit UnitTests ;;
     functional) run_phpunit FunctionalTests ;;
     composer)   composer validate --no-check-lock ;;
-    audit)      composer audit --abandoned=report ;;
+    audit)      composer audit --abandoned=fail ;;
     ci)
         composer validate --no-check-lock
         run_lint
