@@ -13,8 +13,8 @@ dependencies.
 .. important::
 
     For GitHub VCS installations, Composer must be able to see stable release
-    tags for both repositories. Release 2.0.2 requires the matching
-    EXT:records_list_types 2.0.2 tag.
+    tags for both repositories. Release 2.0.3 requires the matching
+    EXT:records_list_types 2.0.3 tag.
 
 .. code-block:: bash
     :caption: Composer installation
@@ -41,9 +41,9 @@ Requirements
 
 This release supports TYPO3 v14 only:
 
-* TYPO3 CMS 14.3 or later within the v14 series
+* TYPO3 CMS 14.3.11 or later within the v14 series
 * PHP 8.4 or 8.5
-* EXT:records_list_types 2.0.2
+* EXT:records_list_types 2.0.3
 
 TYPO3 v13 support has been dropped. The package is installed through Composer
 only: it ships no :file:`ext_emconf.php` and is not published in the TYPO3

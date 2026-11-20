@@ -3,6 +3,17 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.0.3 — 2026-11-20
+
+### Changed
+
+- Require the matching `webconsulting/records-list-types` 2.0.3, which supports the twelfth
+  constructor argument (`PageLanguageInformationService`) that TYPO3 14.3.11 added to the core
+  Records controller. With 2.0.2 the Records module failed with an `ArgumentCountError` on
+  14.3.11 and 14.3.12.
+- Require TYPO3 `^14.3.11`, the lowest release the paired package supports.
+- Synchronize the documented release and shared stylesheet cache keys with 2.0.3.
+
 ## 2.0.2 — 2026-10-24
 
 ### Changed

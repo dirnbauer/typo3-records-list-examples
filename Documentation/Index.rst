@@ -11,10 +11,10 @@ Records List Examples
     webconsulting/records-list-examples
 
 :Version:
-    2.0.2
+    2.0.3
 
 :TYPO3:
-    14.3 or later
+    14.3.11 or later
 
 :PHP:
     8.4 or 8.5
