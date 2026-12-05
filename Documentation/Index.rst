@@ -19,6 +19,11 @@ Records List Examples
 :PHP:
     8.4 or 8.5
 
+:License:
+    This document is published under the
+    `Creative Commons BY 4.0 <https://creativecommons.org/licenses/by/4.0/>`__
+    license.
+
 This extension adds six ready-to-use view types for the TYPO3 backend Records
 module provided by EXT:records_list_types: Timeline, Catalog, Address book,
 Event list, Gallery and Dashboard. It is TYPO3 v14 only and intentionally
