@@ -3,7 +3,7 @@
 [![CI](https://github.com/dirnbauer/typo3-records-list-examples/actions/workflows/ci.yml/badge.svg)](https://github.com/dirnbauer/typo3-records-list-examples/actions/workflows/ci.yml)
 [![TYPO3 14](https://img.shields.io/badge/TYPO3-14.3-orange)](https://get.typo3.org/version/14)
 [![PHP 8.4](https://img.shields.io/badge/PHP-8.4%2B-777bb4)](https://www.php.net/)
-[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)
+[![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 
 Six ready-to-use view types for the TYPO3 v14 backend **Records** module, and a
 worked reference for writing your own on top of
@@ -115,6 +115,10 @@ reference: [introduction](Documentation/Introduction/Index.rst),
 [developer](Documentation/Developer/Index.rst). Changes are recorded in
 [CHANGELOG.md](CHANGELOG.md).
 
-## License
+## Licence
 
-GPL-2.0-or-later · [Webconsulting](https://github.com/dirnbauer/typo3-records-list-examples)
+[GNU General Public License, version 2 or later](LICENSE) (SPDX: `GPL-2.0-or-later`).
+
+Copyright (C) 2026 webconsulting GmbH
+
+This package contains no third-party material.
