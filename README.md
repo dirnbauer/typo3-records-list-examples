@@ -33,7 +33,7 @@ Records List Types. The package contributes no PHP runtime class.
 | --- | --- |
 | TYPO3 | 14.3.11 or later (v14 series) |
 | PHP | 8.4 or 8.5 |
-| Records List Types | Exact matching 2.0.3 release |
+| Records List Types | Exact matching 2.1.1 release |
 | Installation | Composer mode only |
 
 ## Install
@@ -43,7 +43,7 @@ Neither package is on Packagist, so add both VCS repositories first:
 ```bash
 composer config repositories.records-list-types vcs https://github.com/dirnbauer/typo3-records-list-types.git
 composer config repositories.records-list-examples vcs https://github.com/dirnbauer/typo3-records-list-examples.git
-composer require webconsulting/records-list-examples:^2.0
+composer require webconsulting/records-list-examples:^2.1
 vendor/bin/typo3 extension:setup -e records_list_examples
 vendor/bin/typo3 cache:flush
 ```

@@ -33,6 +33,7 @@ final class ExampleViewRenderingTest extends FunctionalTestCase
 {
     private const int PAGE_ID = 1;
     private const array BUILTIN_VIEWS = ['list', 'grid', 'compact', 'teaser'];
+    private const array REGISTERED_BUILTIN_VIEWS = ['list', 'grid', 'compact', 'teaser', 'canvas'];
 
     protected array $testExtensionsToLoad = [
         'webconsulting/records-list-types',
@@ -121,9 +122,10 @@ final class ExampleViewRenderingTest extends FunctionalTestCase
             self::assertSame('records_list_examples.messages:viewMode.' . $viewId . '.description', $types[$viewId]['description'] ?? null, $viewId);
         }
 
-        $expected = array_merge(self::BUILTIN_VIEWS, self::exampleViewIds());
-        self::assertSame($expected, array_keys($types));
-        self::assertSame($expected, array_keys($registry->getAllowedViewTypes(self::PAGE_ID)), 'addToList() must keep the built-in views next to the example views.');
+        $expectedRegistered = array_merge(self::REGISTERED_BUILTIN_VIEWS, self::exampleViewIds());
+        $expectedAllowed = array_merge(self::BUILTIN_VIEWS, self::exampleViewIds());
+        self::assertSame($expectedRegistered, array_keys($types));
+        self::assertSame($expectedAllowed, array_keys($registry->getAllowedViewTypes(self::PAGE_ID)), 'addToList() must keep the built-in views next to the example views.');
     }
 
     #[Test]
@@ -132,7 +134,7 @@ final class ExampleViewRenderingTest extends FunctionalTestCase
         $this->get(ConnectionPool::class)->getConnectionForTable('pages')->update('pages', ['TSconfig' => ''], ['uid' => self::PAGE_ID]);
 
         self::assertSame(
-            array_merge(self::BUILTIN_VIEWS, self::exampleViewIds()),
+            array_merge(self::REGISTERED_BUILTIN_VIEWS, self::exampleViewIds()),
             array_keys($this->get(ViewTypeRegistry::class)->getViewTypes(self::PAGE_ID)),
             'Configuration/page.tsconfig must register the example views on its own.',
         );

@@ -3,6 +3,18 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.1.1 — 2026-12-08
+
+### Changed
+
+- Require the matching `webconsulting/records-list-types` 2.1.1 release (which adds
+  the opt-in Canvas view, filter provider switch, security hardening, and cross-browser
+  and accessibility fixes).
+- Update `ExampleViewRenderingTest` to account for the built-in opt-in `canvas` view type
+  registered by `records-list-types` 2.1.x.
+- Synchronize the documented release, Composer install constraint (`^2.1`), and shared
+  stylesheet cache keys with 2.1.1.
+
 ## 2.0.3 — 2026-11-20
 
 ### Changed
