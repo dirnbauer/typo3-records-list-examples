@@ -3,6 +3,21 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.1.2 — 2026-12-20
+
+### Added
+
+- `LICENSE`: the unmodified GNU GPL v2 text, which the package always declared
+  (`GPL-2.0-or-later`) but did not ship. The README and the documentation name the
+  copyright holder and the licence; the documentation is licensed under
+  Creative Commons BY 4.0.
+
+### Changed
+
+- Require the matching `webconsulting/records-list-types` 2.1.2 release (visible
+  card descriptions, view modes kept apart per page, complete licence text).
+- Bump the stylesheet cache keys to 2.1.2.
+
 ## 2.1.1 — 2026-12-08
 
 ### Changed

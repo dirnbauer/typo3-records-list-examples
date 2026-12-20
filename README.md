@@ -33,7 +33,7 @@ Records List Types. The package contributes no PHP runtime class.
 | --- | --- |
 | TYPO3 | 14.3.11 or later (v14 series) |
 | PHP | 8.4 or 8.5 |
-| Records List Types | Exact matching 2.1.1 release |
+| Records List Types | Exact matching 2.1.2 release |
 | Installation | Composer mode only |
 
 ## Install
@@ -115,10 +115,6 @@ reference: [introduction](Documentation/Introduction/Index.rst),
 [developer](Documentation/Developer/Index.rst). Changes are recorded in
 [CHANGELOG.md](CHANGELOG.md).
 
-## Licence
+## License
 
-[GNU General Public License, version 2 or later](LICENSE) (SPDX: `GPL-2.0-or-later`).
-
-Copyright (C) 2026 webconsulting GmbH
-
-This package contains no third-party material.
+[GPL-2.0-or-later](LICENSE), Copyright (C) 2026 webconsulting GmbH. No third-party material.

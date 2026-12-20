@@ -3,7 +3,7 @@
  * EXT:records_list_examples.
  */
 
-@import "./record-card-shared.css?v=2.1.1";
+@import "./record-card-shared.css?v=2.1.2";
 
 .rle-catalog {
     /* Container context so the card width scales with the records frame (cqi) */
