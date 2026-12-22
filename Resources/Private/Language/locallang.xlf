@@ -22,7 +22,7 @@
         <note>Name of the Catalog example view in the view switcher.</note>
       </notes>
       <segment>
-        <source>Catalog</source>
+        <source>Catalogue</source>
       </segment>
     </unit>
     <unit id="viewMode.catalog.description">
@@ -30,7 +30,7 @@
         <note>Short description of the Catalog example view, shown next to its name in the view switcher.</note>
       </notes>
       <segment>
-        <source>Visual catalog with large image cards</source>
+        <source>Visual catalogue with large image cards</source>
       </segment>
     </unit>
     <unit id="viewMode.addressbook">

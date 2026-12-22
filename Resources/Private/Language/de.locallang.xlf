@@ -24,7 +24,7 @@
         <note>Name of the Catalog example view in the view switcher.</note>
       </notes>
       <segment state="final">
-        <source>Catalog</source>
+        <source>Catalogue</source>
         <target>Katalog</target>
       </segment>
     </unit>
@@ -33,7 +33,7 @@
         <note>Short description of the Catalog example view, shown next to its name in the view switcher.</note>
       </notes>
       <segment state="final">
-        <source>Visual catalog with large image cards</source>
+        <source>Visual catalogue with large image cards</source>
         <target>Visueller Katalog mit großen Bildkacheln</target>
       </segment>
     </unit>
@@ -106,7 +106,7 @@
       </notes>
       <segment state="final">
         <source>Overview cards with editor-selected columns</source>
-        <target>Überblickskacheln mit redaktionell gewählten Spalten</target>
+        <target>Übersichtskacheln mit redaktionell gewählten Spalten</target>
       </segment>
     </unit>
     <unit id="catalog.placeholder.noImage">
