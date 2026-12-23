@@ -3,6 +3,12 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.1.3 — 2026-12-23
+
+### Changed
+
+- Clarify the German view names and use British English spelling for the catalogue view. This release requires Records List Types 2.1.3.
+
 ## 2.1.2 — 2026-12-20
 
 ### Added
