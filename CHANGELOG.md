@@ -3,6 +3,12 @@
 All notable changes to `webconsulting/records-list-examples` are documented in
 this file.
 
+## 2.1.4 — 2026-12-23
+
+### Fixed
+
+- Use the current release number in the shared stylesheet imports for the catalogue and timeline views. This refreshes cached card styles after an update. Requires Records List Types 2.1.4.
+
 ## 2.1.3 — 2026-12-23
 
 ### Changed
