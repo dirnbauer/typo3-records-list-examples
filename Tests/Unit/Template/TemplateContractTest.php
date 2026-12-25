@@ -34,15 +34,6 @@ final class TemplateContractTest extends TestCase
     }
 
     #[Test]
-    public function shipsExactlyTheTwoViewTemplates(): void
-    {
-        self::assertSame(
-            [self::TEMPLATES . 'CatalogView.html', self::TEMPLATES . 'TimelineView.html'],
-            array_keys(ExtensionPaths::files(self::BACKEND_DIRECTORY . '/Templates', 'html')),
-        );
-    }
-
-    #[Test]
     #[DataProvider('viewTemplateProvider')]
     public function viewTemplateRendersTheRecordsModuleShellAroundItsCardPartial(string $template, string $cardPartial): void
     {

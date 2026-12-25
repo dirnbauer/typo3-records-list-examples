@@ -25,9 +25,7 @@ jobs:
           php-version: '8.4'
           extensions: intl
           coverage: none
-      # The exact matching Records List Types version is deliberate; Composer
-      # warns about exact pins, while ComposerManifestTest enforces this pair.
-      - run: composer validate --no-check-lock
+      - run: composer validate --strict --no-check-lock
       - run: composer install ${{ env.COMPOSER_INSTALL_FLAGS }}
       - name: Security audit (required)
         run: composer audit --abandoned=fail

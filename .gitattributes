@@ -1,0 +1,9 @@
+/Build export-ignore
+/Tests export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/.phpunit.cache export-ignore
+/.editorconfig export-ignore
+/.php-cs-fixer.* export-ignore
+/phpstan.* export-ignore

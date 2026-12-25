@@ -33,7 +33,7 @@ Records List Types. The package contributes no PHP runtime class.
 | --- | --- |
 | TYPO3 | 14.3.11 or later (v14 series) |
 | PHP | 8.4 or 8.5 |
-| Records List Types | Exact matching 2.1.4 release |
+| Records List Types | 2.1.x (`^2.1`) |
 | Installation | Composer mode only |
 
 ## Install
@@ -74,9 +74,8 @@ mod.web_list.gridView.table.tx_myshop_domain_model_product {
 
 Full option reference: [configuration](Documentation/Configuration/Index.rst).
 
-Records List Examples and Records List Types share the same release number.
-The exact parent dependency makes a version mismatch fail at Composer
-resolution rather than appearing as a changed backend view.
+Records List Examples requires a compatible 2.1.x release of Records List
+Types (`^2.1`).
 
 ## Use
 

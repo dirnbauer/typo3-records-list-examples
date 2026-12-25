@@ -23,7 +23,7 @@ Suites:
   unit        Unit tests: TSconfig, labels, templates, stylesheets.
   functional  Functional tests: every example view renders through the Records
               module. SQLite by default; export typo3Database* for MariaDB.
-  composer    composer validate (the exact paired dependency is an intentional warning).
+  composer    composer validate --strict --no-check-lock.
   audit       composer audit; Fail on advisories or abandoned dependencies.
   ci          composer, lint, cgl, phpstan and unit (functional needs a database).
 
