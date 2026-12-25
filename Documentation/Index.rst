@@ -11,7 +11,7 @@ Records List Examples
     webconsulting/records-list-examples
 
 :Version:
-    2.1.4
+    2.1.6
 
 :TYPO3:
     14.3.11 or later

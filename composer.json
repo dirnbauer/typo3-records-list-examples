@@ -45,7 +45,7 @@
     "extra": {
         "typo3/cms": {
             "extension-key": "records_list_examples",
-            "version": "2.1.5"
+            "version": "2.1.6"
         }
     },
     "repositories": [
